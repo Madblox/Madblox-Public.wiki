@@ -1,1 +1,1 @@
-Welcome to the Madblox Public wiki!
+fandom.com/madblox
