@@ -1,8 +1,9 @@
-**The Offical Madblox Wiki!**
+# **The Offical Madblox Wiki!**
 
-Features Pages
-* Main
-* All pages
-* Madblxx
-* yomi
-* 1
+# **Featured Pages**
+ * Main
+ * All pages
+ * Madblxx## 
+ * yomi
+ * [a](a)
+***
