@@ -1,1 +1,1 @@
-**## The Madblox Wiki**
+**The Madblox Wiki**
